@@ -1,0 +1,26 @@
+
+{
+  "appId": "ReforgerCalc",
+  "asar": true,
+  "productName": "Mildot Estimator",
+  "directories": {
+    "output": "release/${version}"
+  },
+  "files": [
+    "dist",
+    "dist-electron"
+  ],
+  "win": {
+    "icon": "public/bino.png",
+    "target": [
+      {
+        "target": "portable",
+        "arch": [
+          "x64"
+        ]
+      }
+    ]
+  },
+  "linux": null,
+  "mac": null
+}
